@@ -1,0 +1,17 @@
+{
+  "dxt_version": "0.1",
+  "name": "simple_indexer",
+  "description": "Lean Claude Desktop indexer using hash + SQLite + Gemini CLI",
+  "version": "0.1.0",
+  "author": {
+    "name": "Simon Holm"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server.js"]
+    }
+  }
+}
